@@ -1,0 +1,51 @@
+Step 1: Initialize three counters
+
+charCount = 0
+wordCount = 0
+vowelCount = 0
+
+
+Step 2: Read the sentence character by character until the period (.) is reached.
+
+Step 3: For each character:
+
+Increment charCount by 1
+
+If the character is a vowel (a, e, i, o, u in either lowercase or uppercase), increment vowelCount
+
+If the character is a space, increment wordCount
+
+Step 4: After reading all characters (including the last period):
+
+Increment wordCount by 1 to account for the last word (since the last word isn’t followed by a space)
+
+Step 5: Output the results:
+
+Length of sentence = charCount
+Number of words = wordCount
+Number of vowels = vowelCount
+
+Example in Pseudocode
+charCount = 0
+wordCount = 0
+vowelCount = 0
+
+READ character
+
+WHILE character != '.'
+    charCount = charCount + 1
+    IF character IN ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U']
+        vowelCount = vowelCount + 1
+    ENDIF
+    IF character == ' '
+        wordCount = wordCount + 1
+    ENDIF
+    READ next character
+ENDWHILE
+
+charCount = charCount + 1      // include the period
+wordCount = wordCount + 1      // include the last word
+
+PRINT "Length of sentence:", charCount
+PRINT "Number of words:", wordCount
+PRINT "Number of vowels:", vowelCount
